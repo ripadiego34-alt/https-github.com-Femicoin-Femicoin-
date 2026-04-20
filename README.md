@@ -1,2 +1,3 @@
 # https-github.com-Femicoin-Femicoin-
-Repositorio para promocionar la criptomonedas Buddycoin ( BDY )
+Repositorio para uso a criterio del interesado 
+uso de libre destino 
